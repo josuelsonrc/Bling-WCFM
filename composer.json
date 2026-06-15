@@ -1,0 +1,15 @@
+{
+  "name": "codex/bling-erp-woocommerce-wcfm",
+  "description": "Bling ERP integration for WooCommerce and WCFM Marketplace.",
+  "type": "wordpress-plugin",
+  "license": "proprietary",
+  "autoload": {
+    "psr-4": {
+      "BlingWcfm\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  }
+}
+
